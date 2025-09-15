@@ -1,0 +1,3 @@
+git remote add origin https://github.com/Felipekalinovski/https-github.com-Zie619-n8n-workflows.git
+git branch -M principal
+git push - u origem main
